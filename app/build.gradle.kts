@@ -21,7 +21,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "org.cityman.camera"
+        applicationId = "org.talkman.camera"
         minSdk = 30
         targetSdk = 36
         versionCode = 8

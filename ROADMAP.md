@@ -267,7 +267,7 @@ Oggi (6 fotogrammi): circa 2 s di fusione sovrapposta alla cattura, 1 s di rifin
 
 Rimandata dall'utente il 31/10: per ora si lavora sulle fasi 1–4.
 
-- Arco nel device tree cityman come app di sistema (prebuilt firmato o compilata da sorgente),
+- Arco nel device tree talkman come app di sistema (prebuilt firmato o compilata da sorgente),
   scelta dell'utente se affiancarla ad Aperture o sostituirla come predefinita.
 - Dal lato HAL, se possibile: profilo di rumore nei metadati statici (dal modello misurato
   dall'app), modalità di anteprima binned a 30 fps, ISO manuale oltre 342.

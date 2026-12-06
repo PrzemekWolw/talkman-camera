@@ -3,7 +3,7 @@
 Arco burst lab: the multi-frame pipeline of the app, on a computer.
 
 It reads a burst saved by the app's developer option "Save bursts for tuning"
-(Android/data/org.cityman.camera/files/bursts/<name>: frame_NN.raw16, meta.json,
+(Android/data/org.talkman.camera/files/bursts/<name>: frame_NN.raw16, meta.json,
 hal.jpg, arco.jpg) and develops it with the same steps and parameters as the GPU
 shaders, so tone, colour and noise can be tuned without the phone. It also holds
 prototypes that are not in the app yet (frequency-domain merge, local Laplacian

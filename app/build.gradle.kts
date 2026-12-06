@@ -12,7 +12,7 @@ val keystoreProperties = Properties().apply {
 }
 
 android {
-    namespace = "org.cityman.camera"
+    namespace = "org.talkman.camera"
     // The AndroidX libraries in use need compileSdk 37; the app still targets Android 16 (API 36).
     compileSdk {
         version = release(37) {

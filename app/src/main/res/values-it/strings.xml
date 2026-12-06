@@ -60,7 +60,7 @@
     <string name="settings_gallery_title">Galleria</string>
     <string name="settings_gallery_desc">Si apre toccando la miniatura accanto al pulsante di scatto.</string>
     <string name="group_about">informazioni</string>
-    <string name="about_desc">Fotocamera per il Lumia 950 XL con LineageOS. Software libero, GPL-3.0.</string>
+    <string name="about_desc">Fotocamera per il Lumia 950 con LineageOS. Software libero, GPL-3.0.</string>
     <string name="switch_on">Sì</string>
     <string name="switch_off">No</string>
     <string name="settings_accent">Colore d\'accento di sistema</string>

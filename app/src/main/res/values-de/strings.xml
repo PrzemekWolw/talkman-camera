@@ -60,7 +60,7 @@
     <string name="settings_gallery_title">Galerie</string>
     <string name="settings_gallery_desc">Öffnet sich beim Tippen auf das Vorschaubild neben dem Auslöser.</string>
     <string name="group_about">Über</string>
-    <string name="about_desc">Kamera für das Lumia 950 XL mit LineageOS. Freie Software, GPL-3.0.</string>
+    <string name="about_desc">Kamera für das Lumia 950 mit LineageOS. Freie Software, GPL-3.0.</string>
     <string name="switch_on">An</string>
     <string name="switch_off">Aus</string>
     <string name="settings_accent">Systemakzentfarbe</string>

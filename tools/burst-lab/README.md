@@ -10,13 +10,13 @@ Needs Python 3 with numpy, scipy and Pillow.
 
 1. Settings → General → **Save bursts for tuning** (developer option, off by default).
 2. Take an MF photo. The app writes into
-   `Android/data/org.cityman.camera/files/bursts/burst_<date>/`:
+   `Android/data/org.talkman.camera/files/bursts/burst_<date>/`:
    - `frame_NN.raw16`: every RAW frame, 16-bit little endian, tightly packed;
    - `meta.json`: size, CFA layout, black/white level, AWB gains, colour matrix, lens shading map,
      burst plan (ISO, exposure, gain, under-exposure, highlight frames) and the processing options;
    - `hal.jpg`: the camera's own JPEG of the same moment;
    - `arco.jpg`: what the app saved.
-3. Copy it: `adb pull /sdcard/Android/data/org.cityman.camera/files/bursts/ .`
+3. Copy it: `adb pull /sdcard/Android/data/org.talkman.camera/files/bursts/ .`
 
 A 12-frame burst of the rear camera takes about 480 MB: turn the option off again when done.
 

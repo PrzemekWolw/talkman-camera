@@ -1,4 +1,4 @@
-<p>Arco è un'app fotocamera Camera2 scritta per il Microsoft Lumia 950 XL (cityman) con il port della community di LineageOS 23.2 (Android 16). Funziona anche su altri telefoni con Camera2 completa, ma è tarata per questo: limiti del suo HAL, sensori e GPU.</p>
+<p>Arco è un'app fotocamera Camera2 scritta per il Microsoft Lumia 950 (talkman) con il port della community di LineageOS 23.2 (Android 16). Funziona anche su altri telefoni con Camera2 completa, ma è tarata per questo: limiti del suo HAL, sensori e GPU.</p>
 
 <p>Funziona da Android 11 in poi. Quello che il telefono non sa fare si spegne da solo: il multi-frame richiede RAW, esposizione manuale e OpenGL ES 3.1; i quadranti i controlli Camera2 corrispondenti.</p>
 

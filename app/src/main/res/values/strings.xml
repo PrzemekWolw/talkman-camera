@@ -61,7 +61,7 @@
     <string name="settings_gallery_title">Gallery</string>
     <string name="settings_gallery_desc">Opened by the thumbnail next to the shutter button.</string>
     <string name="group_about">about</string>
-    <string name="about_desc">Camera for the Lumia 950 XL running LineageOS. Free software, GPL-3.0.</string>
+    <string name="about_desc">Camera for the Lumia 950 running LineageOS. Free software, GPL-3.0.</string>
     <string name="switch_on">On</string>
     <string name="switch_off">Off</string>
     <string name="settings_accent">System accent colour</string>

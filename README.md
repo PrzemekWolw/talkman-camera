@@ -1,12 +1,12 @@
-# Arco — camera app for the Lumia 950 XL (cityman) LineageOS port
+# Arco — camera app for the Lumia 950 (talkman) LineageOS port
 
-A Camera2 camera app written for the Microsoft Lumia 950 XL running our LineageOS 23.2
+A Camera2 camera app written for the Microsoft Lumia 950 running our LineageOS 23.2
 (Android 16) port. Manual controls sit on half-ring dials around the shutter button, in the
 spirit of the old Windows Phone camera. The look is inspired by it, not copied: every icon,
 the launcher icon and the layout are original, and the app uses no Microsoft or Nokia names,
 fonts or assets.
 
-Package `org.cityman.camera`, minSdk 30 (Android 11), targetSdk 36 (compileSdk 37.2, which the
+Package `org.talkman.camera`, minSdk 30 (Android 11), targetSdk 36 (compileSdk 37.2, which the
 AndroidX libraries in use require). It also runs on older phones and ROMs: see
 [Android versions and older phones](#android-versions-and-older-phones).
 
@@ -77,12 +77,12 @@ AndroidX libraries in use require). It also runs on older phones and ROMs: see
   English, Spanish, French and German.
 - Release builds use R8 (about 1.9 MB) and are signed from `keystore.properties` (storeFile,
   storePassword, keyAlias, keyPassword; not in git) when present. Releases with the APK are on
-  [GitHub](https://github.com/giannoccarol/cityman-camera/releases); GitHub Actions builds the
+  [GitHub](https://github.com/PrzemekWolw/talkman-camera/releases); GitHub Actions builds the
   debug APK and runs the unit tests on every push.
 
 - Multi-frame RAW processing (see below), optional.
 - Developer option "Save bursts for tuning": the RAW frames of each multi-frame photo, with the
-  metadata of the merge, go to `Android/data/org.cityman.camera/files/bursts/`.
+  metadata of the merge, go to `Android/data/org.talkman.camera/files/bursts/`.
   [tools/burst-lab](tools/burst-lab/README.md) develops them on a computer with the same steps
   as the app, and holds prototypes (Wiener merge, local Laplacian tone mapping, super-resolution,
   another hot pixel test) measured on synthetic bursts, not yet in the app.
@@ -131,7 +131,7 @@ emulator, on API 33 as well: the emulator's GL → encoder path, not the Android
 
 ## Phone notes
 
-From the HAL's static metadata on the cityman (31/10/2026):
+From the HAL static metadata of a Lumia 950 XL (cityman, 31/10/2026):
 
 | | rear (0) | front (1) |
 |---|---|---|
@@ -153,7 +153,7 @@ HAL's own auto white balance uses (178/−34/−16 … in /128 units), so manual
 Needs JDK 17+ and the Android SDK (platform 37.2, build tools); no Android source tree.
 
 ```bash
-cd cityman-camera
+cd talkman-camera
 ./gradlew assembleDebug
 ```
 
@@ -167,7 +167,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ```bash
-adb shell am start -n org.cityman.camera/.MainActivity
+adb shell am start -n org.talkman.camera/.MainActivity
 ```
 
 Camera log lines are tagged `ArcoCamera`:
@@ -180,7 +180,7 @@ Debug builds also take commands over adb while the app is in the foreground (no 
 for example a DNG shot at ISO 200:
 
 ```bash
-adb shell am broadcast -a org.cityman.camera.DEBUG --ez dng true --ei iso 200 --ez shoot true
+adb shell am broadcast -a org.talkman.camera.DEBUG --ez dng true --ei iso 200 --ez shoot true
 ```
 
 Extras: `dng`, `mf`, `frames`, `iso` (0 = auto), `shutter_us`, `wb` (Kelvin, 0 = auto),

@@ -60,7 +60,7 @@
     <string name="settings_gallery_title">Galerie</string>
     <string name="settings_gallery_desc">S\'ouvre en touchant la miniature à côté du déclencheur.</string>
     <string name="group_about">à propos</string>
-    <string name="about_desc">Appareil photo pour le Lumia 950 XL sous LineageOS. Logiciel libre, GPL-3.0.</string>
+    <string name="about_desc">Appareil photo pour le Lumia 950 sous LineageOS. Logiciel libre, GPL-3.0.</string>
     <string name="switch_on">Oui</string>
     <string name="switch_off">Non</string>
     <string name="settings_accent">Couleur d\'accent du système</string>

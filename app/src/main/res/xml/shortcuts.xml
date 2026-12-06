@@ -7,8 +7,8 @@
         android:shortcutShortLabel="@string/shortcut_video">
         <intent
             android:action="android.media.action.VIDEO_CAMERA"
-            android:targetPackage="org.cityman.camera"
-            android:targetClass="org.cityman.camera.MainActivity" />
+            android:targetPackage="org.talkman.camera"
+            android:targetClass="org.talkman.camera.MainActivity" />
     </shortcut>
     <shortcut
         android:shortcutId="selfie"
@@ -16,8 +16,8 @@
         android:icon="@drawable/ic_shortcut_selfie"
         android:shortcutShortLabel="@string/shortcut_selfie">
         <intent
-            android:action="org.cityman.camera.action.SELFIE"
-            android:targetPackage="org.cityman.camera"
-            android:targetClass="org.cityman.camera.MainActivity" />
+            android:action="org.talkman.camera.action.SELFIE"
+            android:targetPackage="org.talkman.camera"
+            android:targetClass="org.talkman.camera.MainActivity" />
     </shortcut>
 </shortcuts>

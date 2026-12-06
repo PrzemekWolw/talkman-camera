@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "cityman-camera"
+rootProject.name = "talkman-camera"
 include(":app")
